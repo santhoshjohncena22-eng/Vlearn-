@@ -1,0 +1,33 @@
+{
+  "short_name": "V Learn",
+  "name": "V Learn Tuition Centre",
+  "description": "V Learn Tuition Centre App - LKG to 10th Std, Nagharbhavi Bangalore",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#07112a",
+  "background_color": "#07112a",
+  "categories": ["education"],
+  "lang": "en-IN",
+  "dir": "ltr",
+  "scope": "/"
+}
